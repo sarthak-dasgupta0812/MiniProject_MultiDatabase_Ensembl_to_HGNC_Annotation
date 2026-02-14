@@ -1,0 +1,2 @@
+# MiniProject_MultiDatabase_Ensembl_to_HGNC_Annotation
+R based bioinformatics pipeline for converting Ensembl Gene IDs to HGNC symbols using biomaRt, org.Hs.eg.db, and EnsDb.Hsapiens.v86. Performed cross database validation, achieved consistent 1:1 mappings for majority of genes, identified unmapped or deprecated IDs, and generated reproducible annotation tables for downstream transcriptomic analyses.
